@@ -1,0 +1,2483 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-19T22:08:12+00:00",
+  "discovery": {
+    "candidate_count": 0,
+    "candidates": [],
+    "providers": [],
+    "rejected_placeholder_count": 11,
+    "queries": []
+  },
+  "source_count": 49,
+  "active_sources": 18,
+  "stale_sources": 0,
+  "low_frequency_sources": 1,
+  "no_config_sources": 3,
+  "attachment_only_sources": 10,
+  "inactive_sources": 4,
+  "disabled_discovered_candidates": 21,
+  "extracted": 863,
+  "safe_configs": 459,
+  "endpoint_safe_configs": 636,
+  "tested": 641,
+  "tcp_reachable": 524,
+  "tcp_unreachable": 112,
+  "proxy_verified": 296,
+  "telegram_protocol_verification": {
+    "generated_at": "2026-12-19T22:08:12Z",
+    "candidate_total": 459,
+    "supported_candidates_total": 425,
+    "selected_for_probe": 300,
+    "skipped_unsupported_or_invalid": 34,
+    "tested": 299,
+    "config_rejected": 1,
+    "probe_failed": 138,
+    "protocol_verified": 161,
+    "verification": "sing-box authenticated outbound request fetched a body-producing HTTPS endpoint with HTTP 2xx",
+    "test_urls": [
+      "https://www.cloudflare.com/cdn-cgi/trace",
+      "https://www.microsoft.com/robots.txt",
+      "https://www.google.com/robots.txt",
+      "https://www.wikipedia.org/robots.txt"
+    ],
+    "core_version": "sing-box version 1.14.4",
+    "batch_errors": []
+  },
+  "unique_configs": 459,
+  "feed_config_count": 296,
+  "feed_extracted": 839,
+  "feed_tested": 617,
+  "feed_tcp_reachable": 524,
+  "external_sources": {
+    "status": "fresh_verified_snapshot",
+    "generated_at": "2026-12-19T03:45:51Z",
+    "age_hours": 18.49,
+    "included": 22,
+    "protocol_verified": 22,
+    "verification": "sing-box authenticated outbound request fetched a body-producing HTTPS endpoint with HTTP 2xx"
+  },
+  "ranked_sources": [
+    {
+      "id": "telegram-configraygan",
+      "channel": "configraygan",
+      "enabled": true,
+      "discovered": false,
+      "status": "active",
+      "message_count": 17,
+      "extracted": 143,
+      "endpoint_safe_configs": 78,
+      "safe_configs": 73,
+      "tested": 80,
+      "tcp_reachable": 73,
+      "tcp_unreachable": 5,
+      "proxy_verified": 52,
+      "last_post_at": "2026-12-18T21:03:13+00:00",
+      "last_seen_at": "2026-12-19T22:00:02+00:00",
+      "errors": [],
+      "age_days": 1.04,
+      "attachment_count": 0,
+      "attachment_extensions_found": [],
+      "median_tcp_latency_ms": 11.52,
+      "trust_assessment": {
+        "provenance": "configured_source",
+        "activity": {
+          "last_post_at": "2026-12-18T21:03:13+00:00",
+          "age_days": 1.04
+        },
+        "structural_safety": {
+          "tested": 80,
+          "endpoint_safe": 78
+        },
+        "availability": {
+          "tcp_reachable": 73,
+          "tested": 80
+        },
+        "protocol_verification": "verified",
+        "stability": "requires_repeated_scheduled_observations",
+        "source_reputation": "not_independently_audited",
+        "privacy": "unknown_operator_logging_and_retention_policy"
+      },
+      "rank": 1
+    },
+    {
+      "id": "discovered-v2ma-apk",
+      "channel": "v2ma_apk",
+      "enabled": true,
+      "discovered": true,
+      "status": "active",
+      "message_count": 20,
+      "extracted": 127,
+      "endpoint_safe_configs": 79,
+      "safe_configs": 65,
+      "tested": 80,
+      "tcp_reachable": 65,
+      "tcp_unreachable": 14,
+      "proxy_verified": 3,
+      "last_post_at": "2026-12-03T22:19:55+00:00",
+      "last_seen_at": "2026-12-19T22:01:12+00:00",
+      "errors": [],
+      "age_days": 15.99,
+      "attachment_count": 1,
+      "attachment_extensions_found": [
+        ".txt"
+      ],
+      "median_tcp_latency_ms": 93.27,
+      "trust_assessment": {
+        "provenance": "discovered_public_candidate",
+        "activity": {
+          "last_post_at": "2026-12-03T22:19:55+00:00",
+          "age_days": 15.99
+        },
+        "structural_safety": {
+          "tested": 80,
+          "endpoint_safe": 79
+        },
+        "availability": {
+          "tcp_reachable": 65,
+          "tested": 80
+        },
+        "protocol_verification": "verified",
+        "stability": "requires_repeated_scheduled_observations",
+        "source_reputation": "not_independently_audited",
+        "privacy": "unknown_operator_logging_and_retention_policy"
+      },
+      "rank": 2
+    },
+    {
+      "id": "vpsave-telegram",
+      "channel": "VPsave",
+      "enabled": true,
+      "discovered": false,
+      "status": "active",
+      "message_count": 20,
+      "extracted": 192,
+      "endpoint_safe_configs": 79,
+      "safe_configs": 59,
+      "tested": 80,
+      "tcp_reachable": 59,
+      "tcp_unreachable": 20,
+      "proxy_verified": 23,
+      "last_post_at": "2026-12-19T12:34:26+00:00",
+      "last_seen_at": "2026-12-19T22:01:49+00:00",
+      "errors": [],
+      "age_days": 0.39,
+      "attachment_count": 0,
+      "attachment_extensions_found": [],
+      "median_tcp_latency_ms": 27.39,
+      "trust_assessment": {
+        "provenance": "configured_source",
+        "activity": {
+          "last_post_at": "2026-12-19T12:34:26+00:00",
+          "age_days": 0.39
+        },
+        "structural_safety": {
+          "tested": 80,
+          "endpoint_safe": 79
+        },
+        "availability": {
+          "tcp_reachable": 59,
+          "tested": 80
+        },
+        "protocol_verification": "verified",
+        "stability": "requires_repeated_scheduled_observations",
+        "source_reputation": "not_independently_audited",
+        "privacy": "unknown_operator_logging_and_retention_policy"
+      },
+      "rank": 3
+    },
+    {
+      "id": "marambashi-telegram",
+      "channel": "MARAMBASHI",
+      "enabled": true,
+      "discovered": false,
+      "status": "active",
+      "message_count": 18,
+      "extracted": 53,
+      "endpoint_safe_configs": 53,
+      "safe_configs": 52,
+      "tested": 53,
+      "tcp_reachable": 52,
+      "tcp_unreachable": 1,
+      "proxy_verified": 50,
+      "last_post_at": "2026-12-19T21:29:27+00:00",
+      "last_seen_at": "2026-12-19T22:00:33+00:00",
+      "errors": [],
+      "age_days": 0.02,
+      "attachment_count": 4,
+      "attachment_extensions_found": [
+        ".npvs"
+      ],
+      "median_tcp_latency_ms": 9.88,
+      "trust_assessment": {
+        "provenance": "configured_source",
+        "activity": {
+          "last_post_at": "2026-12-19T21:29:27+00:00",
+          "age_days": 0.02
+        },
+        "structural_safety": {
+          "tested": 53,
+          "endpoint_safe": 53
+        },
+        "availability": {
+          "tcp_reachable": 52,
+          "tested": 53
+        },
+        "protocol_verification": "verified",
+        "stability": "requires_repeated_scheduled_observations",
+        "source_reputation": "not_independently_audited",
+        "privacy": "unknown_operator_logging_and_retention_policy",
+        "attachment_protocol_verification": "protocol_verified"
+      },
+      "rank": 4,
+      "attachment_candidate_count": 25,
+      "attachment_tcp_reachable_count": 23,
+      "attachment_protocol_verified_count": 19,
+      "attachment_status": "protocol_verified"
+    },
+    {
+      "id": "discovered-marambashi2",
+      "channel": "Marambashi2",
+      "enabled": true,
+      "discovered": true,
+      "status": "active",
+      "message_count": 18,
+      "extracted": 47,
+      "endpoint_safe_configs": 47,
+      "safe_configs": 46,
+      "tested": 47,
+      "tcp_reachable": 46,
+      "tcp_unreachable": 1,
+      "proxy_verified": 49,
+      "last_post_at": "2026-12-19T20:52:01+00:00",
+      "last_seen_at": "2026-12-19T22:00:38+00:00",
+      "errors": [],
+      "age_days": 0.05,
+      "attachment_count": 4,
+      "attachment_extensions_found": [
+        ".npvs"
+      ],
+      "median_tcp_latency_ms": 9.81,
+      "trust_assessment": {
+        "provenance": "discovered_public_candidate",
+        "activity": {
+          "last_post_at": "2026-12-19T20:52:01+00:00",
+          "age_days": 0.05
+        },
+        "structural_safety": {
+          "tested": 47,
+          "endpoint_safe": 47
+        },
+        "availability": {
+          "tcp_reachable": 46,
+          "tested": 47
+        },
+        "protocol_verification": "verified",
+        "stability": "requires_repeated_scheduled_observations",
+        "source_reputation": "not_independently_audited",
+        "privacy": "unknown_operator_logging_and_retention_policy",
+        "attachment_protocol_verification": "protocol_verified"
+      },
+      "rank": 5,
+      "attachment_candidate_count": 25,
+      "attachment_tcp_reachable_count": 23,
+      "attachment_protocol_verified_count": 19,
+      "attachment_status": "protocol_verified"
+    },
+    {
+      "id": "discovered-surfboardv2ray",
+      "channel": "Surfboardv2ray",
+      "enabled": true,
+      "discovered": true,
+      "status": "active",
+      "message_count": 20,
+      "extracted": 44,
+      "endpoint_safe_configs": 44,
+      "safe_configs": 44,
+      "tested": 44,
+      "tcp_reachable": 44,
+      "tcp_unreachable": 0,
+      "proxy_verified": 44,
+      "last_post_at": "2026-12-19T21:00:56+00:00",
+      "last_seen_at": "2026-12-19T22:01:10+00:00",
+      "errors": [],
+      "age_days": 0.04,
+      "attachment_count": 0,
+      "attachment_extensions_found": [],
+      "median_tcp_latency_ms": 9.55,
+      "trust_assessment": {
+        "provenance": "discovered_public_candidate",
+        "activity": {
+          "last_post_at": "2026-12-19T21:00:56+00:00",
+          "age_days": 0.04
+        },
+        "structural_safety": {
+          "tested": 44,
+          "endpoint_safe": 44
+        },
+        "availability": {
+          "tcp_reachable": 44,
+          "tested": 44
+        },
+        "protocol_verification": "verified",
+        "stability": "requires_repeated_scheduled_observations",
+        "source_reputation": "not_independently_audited",
+        "privacy": "unknown_operator_logging_and_retention_policy"
+      },
+      "rank": 6
+    },
+    {
+      "id": "telegram-npvt-vpn",
+      "channel": "NPVT_VPN",
+      "enabled": true,
+      "discovered": false,
+      "status": "active",
+      "message_count": 20,
+      "extracted": 56,
+      "endpoint_safe_configs": 55,
+      "safe_configs": 28,
+      "tested": 56,
+      "tcp_reachable": 28,
+      "tcp_unreachable": 27,
+      "proxy_verified": 8,
+      "last_post_at": "2026-12-19T06:19:31+00:00",
+      "last_seen_at": "2026-12-19T22:02:29+00:00",
+      "errors": [],
+      "age_days": 0.65,
+      "attachment_count": 4,
+      "attachment_extensions_found": [
+        ".npvs"
+      ],
+      "median_tcp_latency_ms": 19.34,
+      "trust_assessment": {
+        "provenance": "configured_source",
+        "activity": {
+          "last_post_at": "2026-12-19T06:19:31+00:00",
+          "age_days": 0.65
+        },
+        "structural_safety": {
+          "tested": 56,
+          "endpoint_safe": 55
+        },
+        "availability": {
+          "tcp_reachable": 28,
+          "tested": 56
+        },
+        "protocol_verification": "verified",
+        "stability": "requires_repeated_scheduled_observations",
+        "source_reputation": "not_independently_audited",
+        "privacy": "unknown_operator_logging_and_retention_policy"
+      },
+      "rank": 7
+    },
+    {
+      "id": "discovered-configx2ray",
+      "channel": "ConfigX2ray",
+      "enabled": true,
+      "discovered": true,
+      "status": "active",
+      "message_count": 20,
+      "extracted": 31,
+      "endpoint_safe_configs": 31,
+      "safe_configs": 28,
+      "tested": 31,
+      "tcp_reachable": 28,
+      "tcp_unreachable": 3,
+      "proxy_verified": 29,
+      "last_post_at": "2026-12-19T21:57:31+00:00",
+      "last_seen_at": "2026-12-19T22:00:16+00:00",
+      "errors": [],
+      "age_days": 0.0,
+      "attachment_count": 10,
+      "attachment_extensions_found": [
+        ".npvt"
+      ],
+      "median_tcp_latency_ms": 21.69,
+      "trust_assessment": {
+        "provenance": "discovered_public_candidate",
+        "activity": {
+          "last_post_at": "2026-12-19T21:57:31+00:00",
+          "age_days": 0.0
+        },
+        "structural_safety": {
+          "tested": 31,
+          "endpoint_safe": 31
+        },
+        "availability": {
+          "tcp_reachable": 28,
+          "tested": 31
+        },
+        "protocol_verification": "verified",
+        "stability": "requires_repeated_scheduled_observations",
+        "source_reputation": "not_independently_audited",
+        "privacy": "unknown_operator_logging_and_retention_policy",
+        "attachment_protocol_verification": "protocol_verified"
+      },
+      "rank": 8,
+      "attachment_candidate_count": 361,
+      "attachment_tcp_reachable_count": 305,
+      "attachment_protocol_verified_count": 26,
+      "attachment_status": "protocol_verified"
+    },
+    {
+      "id": "telegram-configwireguard",
+      "channel": "ConfigWireguard",
+      "enabled": true,
+      "discovered": false,
+      "status": "active",
+      "message_count": 17,
+      "extracted": 23,
+      "endpoint_safe_configs": 23,
+      "safe_configs": 23,
+      "tested": 23,
+      "tcp_reachable": 23,
+      "tcp_unreachable": 0,
+      "proxy_verified": 0,
+      "last_post_at": "2026-12-19T13:47:16+00:00",
+      "last_seen_at": "2026-12-19T22:00:15+00:00",
+      "errors": [],
+      "age_days": 0.34,
+      "attachment_count": 5,
+      "attachment_extensions_found": [
+        ".ovpn"
+      ],
+      "median_tcp_latency_ms": 28.63,
+      "trust_assessment": {
+        "provenance": "configured_source",
+        "activity": {
+          "last_post_at": "2026-12-19T13:47:16+00:00",
+          "age_days": 0.34
+        },
+        "structural_safety": {
+          "tested": 23,
+          "endpoint_safe": 23
+        },
+        "availability": {
+          "tcp_reachable": 23,
+          "tested": 23
+        },
+        "protocol_verification": "failed_or_not_verified",
+        "stability": "requires_repeated_scheduled_observations",
+        "source_reputation": "not_independently_audited",
+        "privacy": "unknown_operator_logging_and_retention_policy"
+      },
+      "rank": 9
+    },
+    {
+      "id": "discovered-abc-vpn-configs",
+      "channel": "abc_vpn_configs",
+      "enabled": true,
+      "discovered": true,
+      "status": "active",
+      "message_count": 20,
+      "extracted": 18,
+      "endpoint_safe_configs": 18,
+      "safe_configs": 18,
+      "tested": 18,
+      "tcp_reachable": 18,
+      "tcp_unreachable": 0,
+      "proxy_verified": 0,
+      "last_post_at": "2026-12-19T21:22:19+00:00",
+      "last_seen_at": "2026-12-19T22:00:02+00:00",
+      "errors": [],
+      "age_days": 0.03,
+      "attachment_count": 0,
+      "attachment_extensions_found": [],
+      "median_tcp_latency_ms": 0.82,
+      "trust_assessment": {
+        "provenance": "discovered_public_candidate",
+        "activity": {
+          "last_post_at": "2026-12-19T21:22:19+00:00",
+          "age_days": 0.03
+        },
+        "structural_safety": {
+          "tested": 18,
+          "endpoint_safe": 18
+        },
+        "availability": {
+          "tcp_reachable": 18,
+          "tested": 18
+        },
+        "protocol_verification": "failed_or_not_verified",
+        "stability": "requires_repeated_scheduled_observations",
+        "source_reputation": "not_independently_audited",
+        "privacy": "unknown_operator_logging_and_retention_policy"
+      },
+      "rank": 10
+    },
+    {
+      "id": "v2ray-free-conf-telegram",
+      "channel": "v2ray_free_conf",
+      "enabled": true,
+      "discovered": false,
+      "status": "active",
+      "message_count": 20,
+      "extracted": 19,
+      "endpoint_safe_configs": 19,
+      "safe_configs": 17,
+      "tested": 19,
+      "tcp_reachable": 17,
+      "tcp_unreachable": 2,
+      "proxy_verified": 2,
+      "last_post_at": "2026-12-19T21:55:01+00:00",
+      "last_seen_at": "2026-12-19T22:01:42+00:00",
+      "errors": [],
+      "age_days": 0.0,
+      "attachment_count": 0,
+      "attachment_extensions_found": [],
+      "median_tcp_latency_ms": 10.3,
+      "trust_assessment": {
+        "provenance": "configured_source",
+        "activity": {
+          "last_post_at": "2026-12-19T21:55:01+00:00",
+          "age_days": 0.0
+        },
+        "structural_safety": {
+          "tested": 19,
+          "endpoint_safe": 19
+        },
+        "availability": {
+          "tcp_reachable": 17,
+          "tested": 19
+        },
+        "protocol_verification": "verified",
+        "stability": "requires_repeated_scheduled_observations",
+        "source_reputation": "not_independently_audited",
+        "privacy": "unknown_operator_logging_and_retention_policy"
+      },
+      "rank": 11
+    },
+    {
+      "id": "discovered-persianvpnhub",
+      "channel": "persianvpnhub",
+      "enabled": true,
+      "discovered": true,
+      "status": "active",
+      "message_count": 20,
+      "extracted": 17,
+      "endpoint_safe_configs": 17,
+      "safe_configs": 17,
+      "tested": 17,
+      "tcp_reachable": 17,
+      "tcp_unreachable": 0,
+      "proxy_verified": 22,
+      "last_post_at": "2026-12-19T19:28:06+00:00",
+      "last_seen_at": "2026-12-19T22:00:42+00:00",
+      "errors": [],
+      "age_days": 0.11,
+      "attachment_count": 3,
+      "attachment_extensions_found": [
+        ".npvt"
+      ],
+      "median_tcp_latency_ms": 81.86,
+      "trust_assessment": {
+        "provenance": "discovered_public_candidate",
+        "activity": {
+          "last_post_at": "2026-12-19T19:28:06+00:00",
+          "age_days": 0.11
+        },
+        "structural_safety": {
+          "tested": 17,
+          "endpoint_safe": 17
+        },
+        "availability": {
+          "tcp_reachable": 17,
+          "tested": 17
+        },
+        "protocol_verification": "verified",
+        "stability": "requires_repeated_scheduled_observations",
+        "source_reputation": "not_independently_audited",
+        "privacy": "unknown_operator_logging_and_retention_policy",
+        "attachment_protocol_verification": "protocol_verified"
+      },
+      "rank": 12,
+      "attachment_candidate_count": 32,
+      "attachment_tcp_reachable_count": 27,
+      "attachment_protocol_verified_count": 22,
+      "attachment_status": "protocol_verified"
+    },
+    {
+      "id": "discovered-free-vpn-configs-v2rayn",
+      "channel": "Free_VPN_Configs_v2rayN",
+      "enabled": true,
+      "discovered": true,
+      "status": "low_frequency",
+      "message_count": 20,
+      "extracted": 18,
+      "endpoint_safe_configs": 18,
+      "safe_configs": 14,
+      "tested": 18,
+      "tcp_reachable": 14,
+      "tcp_unreachable": 4,
+      "proxy_verified": 0,
+      "last_post_at": "2026-10-22T18:00:00+00:00",
+      "last_seen_at": "2026-12-19T22:00:25+00:00",
+      "errors": [],
+      "age_days": 58.17,
+      "attachment_count": 0,
+      "attachment_extensions_found": [],
+      "median_tcp_latency_ms": 1.21,
+      "trust_assessment": {
+        "provenance": "discovered_public_candidate",
+        "activity": {
+          "last_post_at": "2026-10-22T18:00:00+00:00",
+          "age_days": 58.17
+        },
+        "structural_safety": {
+          "tested": 18,
+          "endpoint_safe": 18
+        },
+        "availability": {
+          "tcp_reachable": 14,
+          "tested": 18
+        },
+        "protocol_verification": "failed_or_not_verified",
+        "stability": "requires_repeated_scheduled_observations",
+        "source_reputation": "not_independently_audited",
+        "privacy": "unknown_operator_logging_and_retention_policy"
+      },
+      "rank": 13
+    },
+    {
+      "id": "proxy-kafee-telegram",
+      "channel": "proxy_kafee",
+      "enabled": true,
+      "discovered": false,
+      "status": "active",
+      "message_count": 11,
+      "extracted": 13,
+      "endpoint_safe_configs": 13,
+      "safe_configs": 13,
+      "tested": 13,
+      "tcp_reachable": 13,
+      "tcp_unreachable": 0,
+      "proxy_verified": 2,
+      "last_post_at": "2026-12-19T19:32:51+00:00",
+      "last_seen_at": "2026-12-19T22:01:05+00:00",
+      "errors": [],
+      "age_days": 0.1,
+      "attachment_count": 10,
+      "attachment_extensions_found": [
+        ".ovpn"
+      ],
+      "median_tcp_latency_ms": 9.0,
+      "trust_assessment": {
+        "provenance": "configured_source",
+        "activity": {
+          "last_post_at": "2026-12-19T19:32:51+00:00",
+          "age_days": 0.1
+        },
+        "structural_safety": {
+          "tested": 13,
+          "endpoint_safe": 13
+        },
+        "availability": {
+          "tcp_reachable": 13,
+          "tested": 13
+        },
+        "protocol_verification": "verified",
+        "stability": "requires_repeated_scheduled_observations",
+        "source_reputation": "not_independently_audited",
+        "privacy": "unknown_operator_logging_and_retention_policy"
+      },
+      "rank": 14
+    },
+    {
+      "id": "telegram-jofavpn",
+      "channel": "JOFAVPN",
+      "enabled": true,
+      "discovered": false,
+      "status": "active",
+      "message_count": 20,
+      "extracted": 11,
+      "endpoint_safe_configs": 11,
+      "safe_configs": 11,
+      "tested": 11,
+      "tcp_reachable": 11,
+      "tcp_unreachable": 0,
+      "proxy_verified": 0,
+      "last_post_at": "2026-12-17T13:49:15+00:00",
+      "last_seen_at": "2026-12-19T22:00:32+00:00",
+      "errors": [],
+      "age_days": 2.34,
+      "attachment_count": 7,
+      "attachment_extensions_found": [
+        ".npvs"
+      ],
+      "median_tcp_latency_ms": 18.26,
+      "trust_assessment": {
+        "provenance": "configured_source",
+        "activity": {
+          "last_post_at": "2026-12-17T13:49:15+00:00",
+          "age_days": 2.34
+        },
+        "structural_safety": {
+          "tested": 11,
+          "endpoint_safe": 11
+        },
+        "availability": {
+          "tcp_reachable": 11,
+          "tested": 11
+        },
+        "protocol_verification": "failed_or_not_verified",
+        "stability": "requires_repeated_scheduled_observations",
+        "source_reputation": "not_independently_audited",
+        "privacy": "unknown_operator_logging_and_retention_policy",
+        "attachment_protocol_verification": "not_verified"
+      },
+      "rank": 15,
+      "attachment_candidate_count": 67,
+      "attachment_tcp_reachable_count": 67,
+      "attachment_protocol_verified_count": 0,
+      "attachment_status": "not_verified"
+    },
+    {
+      "id": "telegram-proxymtprotoir",
+      "channel": "ProxyMTProtoIR",
+      "enabled": true,
+      "discovered": false,
+      "status": "active",
+      "message_count": 20,
+      "extracted": 8,
+      "endpoint_safe_configs": 8,
+      "safe_configs": 8,
+      "tested": 8,
+      "tcp_reachable": 8,
+      "tcp_unreachable": 0,
+      "proxy_verified": 0,
+      "last_post_at": "2026-12-19T21:21:55+00:00",
+      "last_seen_at": "2026-12-19T22:03:18+00:00",
+      "errors": [],
+      "age_days": 0.03,
+      "attachment_count": 0,
+      "attachment_extensions_found": [],
+      "median_tcp_latency_ms": 20.15,
+      "trust_assessment": {
+        "provenance": "configured_source",
+        "activity": {
+          "last_post_at": "2026-12-19T21:21:55+00:00",
+          "age_days": 0.03
+        },
+        "structural_safety": {
+          "tested": 8,
+          "endpoint_safe": 8
+        },
+        "availability": {
+          "tcp_reachable": 8,
+          "tested": 8
+        },
+        "protocol_verification": "failed_or_not_verified",
+        "stability": "requires_repeated_scheduled_observations",
+        "source_reputation": "not_independently_audited",
+        "privacy": "unknown_operator_logging_and_retention_policy"
+      },
+      "rank": 16
+    },
+    {
+      "id": "discovered-privatevpns",
+      "channel": "PrivateVPNs",
+      "enabled": true,
+      "discovered": true,
+      "status": "active",
+      "message_count": 20,
+      "extracted": 14,
+      "endpoint_safe_configs": 14,
+      "safe_configs": 4,
+      "tested": 14,
+      "tcp_reachable": 4,
+      "tcp_unreachable": 10,
+      "proxy_verified": 0,
+      "last_post_at": "2026-12-19T20:04:07+00:00",
+      "last_seen_at": "2026-12-19T22:00:45+00:00",
+      "errors": [],
+      "age_days": 0.08,
+      "attachment_count": 0,
+      "attachment_extensions_found": [],
+      "median_tcp_latency_ms": 12.55,
+      "trust_assessment": {
+        "provenance": "discovered_public_candidate",
+        "activity": {
+          "last_post_at": "2026-12-19T20:04:07+00:00",
+          "age_days": 0.08
+        },
+        "structural_safety": {
+          "tested": 14,
+          "endpoint_safe": 14
+        },
+        "availability": {
+          "tcp_reachable": 4,
+          "tested": 14
+        },
+        "protocol_verification": "failed_or_not_verified",
+        "stability": "requires_repeated_scheduled_observations",
+        "source_reputation": "not_independently_audited",
+        "privacy": "unknown_operator_logging_and_retention_policy"
+      },
+      "rank": 17
+    },
+    {
+      "id": "telegram-iranping24",
+      "channel": "iranping24",
+      "enabled": true,
+      "discovered": false,
+      "status": "active",
+      "message_count": 20,
+      "extracted": 3,
+      "endpoint_safe_configs": 3,
+      "safe_configs": 3,
+      "tested": 3,
+      "tcp_reachable": 3,
+      "tcp_unreachable": 0,
+      "proxy_verified": 0,
+      "last_post_at": "2026-12-19T11:44:38+00:00",
+      "last_seen_at": "2026-12-19T22:00:32+00:00",
+      "errors": [],
+      "age_days": 0.43,
+      "attachment_count": 2,
+      "attachment_extensions_found": [
+        ".npvs"
+      ],
+      "median_tcp_latency_ms": 82.17,
+      "trust_assessment": {
+        "provenance": "configured_source",
+        "activity": {
+          "last_post_at": "2026-12-19T11:44:38+00:00",
+          "age_days": 0.43
+        },
+        "structural_safety": {
+          "tested": 3,
+          "endpoint_safe": 3
+        },
+        "availability": {
+          "tcp_reachable": 3,
+          "tested": 3
+        },
+        "protocol_verification": "failed_or_not_verified",
+        "stability": "requires_repeated_scheduled_observations",
+        "source_reputation": "not_independently_audited",
+        "privacy": "unknown_operator_logging_and_retention_policy",
+        "attachment_protocol_verification": "not_verified"
+      },
+      "rank": 18,
+      "attachment_candidate_count": 27,
+      "attachment_tcp_reachable_count": 23,
+      "attachment_protocol_verified_count": 0,
+      "attachment_status": "not_verified"
+    },
+    {
+      "id": "discovered-goudrat-proxy",
+      "channel": "Goudrat_Proxy",
+      "enabled": true,
+      "discovered": true,
+      "status": "active",
+      "message_count": 20,
+      "extracted": 2,
+      "endpoint_safe_configs": 2,
+      "safe_configs": 1,
+      "tested": 2,
+      "tcp_reachable": 1,
+      "tcp_unreachable": 1,
+      "proxy_verified": 0,
+      "last_post_at": "2026-12-18T21:39:36+00:00",
+      "last_seen_at": "2026-12-19T22:00:29+00:00",
+      "errors": [],
+      "age_days": 1.01,
+      "attachment_count": 0,
+      "attachment_extensions_found": [],
+      "median_tcp_latency_ms": 8.37,
+      "trust_assessment": {
+        "provenance": "discovered_public_candidate",
+        "activity": {
+          "last_post_at": "2026-12-18T21:39:36+00:00",
+          "age_days": 1.01
+        },
+        "structural_safety": {
+          "tested": 2,
+          "endpoint_safe": 2
+        },
+        "availability": {
+          "tcp_reachable": 1,
+          "tested": 2
+        },
+        "protocol_verification": "failed_or_not_verified",
+        "stability": "requires_repeated_scheduled_observations",
+        "source_reputation": "not_independently_audited",
+        "privacy": "unknown_operator_logging_and_retention_policy"
+      },
+      "rank": 19
+    },
+    {
+      "id": "telegram-khan-aghavpn",
+      "channel": "Khan_aghavpn",
+      "enabled": true,
+      "discovered": false,
+      "status": "no_reachable_endpoints",
+      "message_count": 19,
+      "extracted": 22,
+      "endpoint_safe_configs": 22,
+      "safe_configs": 0,
+      "tested": 22,
+      "tcp_reachable": 0,
+      "tcp_unreachable": 22,
+      "proxy_verified": 0,
+      "last_post_at": "2026-12-19T09:05:41+00:00",
+      "last_seen_at": "2026-12-19T22:03:19+00:00",
+      "errors": [],
+      "age_days": 0.54,
+      "attachment_count": 8,
+      "attachment_extensions_found": [
+        ".npvt"
+      ],
+      "median_tcp_latency_ms": null,
+      "trust_assessment": {
+        "provenance": "configured_source",
+        "activity": {
+          "last_post_at": "2026-12-19T09:05:41+00:00",
+          "age_days": 0.54
+        },
+        "structural_safety": {
+          "tested": 22,
+          "endpoint_safe": 22
+        },
+        "availability": {
+          "tcp_reachable": 0,
+          "tested": 22
+        },
+        "protocol_verification": "failed_or_not_verified",
+        "stability": "requires_repeated_scheduled_observations",
+        "source_reputation": "not_independently_audited",
+        "privacy": "unknown_operator_logging_and_retention_policy"
+      },
+      "rank": 20
+    },
+    {
+      "id": "discovered-raydikalx",
+      "channel": "Raydikalx",
+      "enabled": true,
+      "discovered": true,
+      "status": "no_reachable_endpoints",
+      "message_count": 20,
+      "extracted": 2,
+      "endpoint_safe_configs": 2,
+      "safe_configs": 0,
+      "tested": 2,
+      "tcp_reachable": 0,
+      "tcp_unreachable": 2,
+      "proxy_verified": 0,
+      "last_post_at": "2026-12-03T18:43:40+00:00",
+      "last_seen_at": "2026-12-19T22:01:06+00:00",
+      "errors": [],
+      "age_days": 16.14,
+      "attachment_count": 3,
+      "attachment_extensions_found": [
+        ".txt"
+      ],
+      "median_tcp_latency_ms": null,
+      "trust_assessment": {
+        "provenance": "discovered_public_candidate",
+        "activity": {
+          "last_post_at": "2026-12-03T18:43:40+00:00",
+          "age_days": 16.14
+        },
+        "structural_safety": {
+          "tested": 2,
+          "endpoint_safe": 2
+        },
+        "availability": {
+          "tcp_reachable": 0,
+          "tested": 2
+        },
+        "protocol_verification": "failed_or_not_verified",
+        "stability": "requires_repeated_scheduled_observations",
+        "source_reputation": "not_independently_audited",
+        "privacy": "unknown_operator_logging_and_retention_policy"
+      },
+      "rank": 21
+    },
+    {
+      "id": "telegram-configshere",
+      "channel": "configshere",
+      "enabled": true,
+      "discovered": false,
+      "status": "no_configs",
+      "message_count": 20,
+      "extracted": 0,
+      "endpoint_safe_configs": 0,
+      "safe_configs": 0,
+      "tested": 0,
+      "tcp_reachable": 0,
+      "tcp_unreachable": 0,
+      "proxy_verified": 0,
+      "last_post_at": "2026-12-18T21:04:54+00:00",
+      "last_seen_at": "2026-12-19T22:00:14+00:00",
+      "errors": [],
+      "age_days": 1.04,
+      "attachment_count": 0,
+      "attachment_extensions_found": [],
+      "trust_assessment": {
+        "provenance": "configured_source",
+        "activity": {
+          "last_post_at": "2026-12-18T21:04:54+00:00",
+          "age_days": 1.04
+        },
+        "structural_safety": {
+          "tested": 0,
+          "endpoint_safe": 0
+        },
+        "availability": {
+          "tcp_reachable": 0,
+          "tested": 0
+        },
+        "protocol_verification": "failed_or_not_verified",
+        "stability": "requires_repeated_scheduled_observations",
+        "source_reputation": "not_independently_audited",
+        "privacy": "unknown_operator_logging_and_retention_policy"
+      },
+      "rank": 22
+    },
+    {
+      "id": "telegram-configvibes",
+      "channel": "Configvibes",
+      "enabled": true,
+      "discovered": false,
+      "status": "attachment_only",
+      "message_count": 20,
+      "extracted": 0,
+      "endpoint_safe_configs": 0,
+      "safe_configs": 0,
+      "tested": 0,
+      "tcp_reachable": 0,
+      "tcp_unreachable": 0,
+      "proxy_verified": 4,
+      "last_post_at": "2026-12-19T20:53:17+00:00",
+      "last_seen_at": "2026-12-19T22:00:14+00:00",
+      "errors": [],
+      "age_days": 0.05,
+      "attachment_count": 17,
+      "attachment_extensions_found": [
+        ".npvs",
+        ".npvt"
+      ],
+      "trust_assessment": {
+        "provenance": "configured_source",
+        "activity": {
+          "last_post_at": "2026-12-19T20:53:17+00:00",
+          "age_days": 0.05
+        },
+        "structural_safety": {
+          "tested": 0,
+          "endpoint_safe": 0
+        },
+        "availability": {
+          "tcp_reachable": 0,
+          "tested": 0
+        },
+        "protocol_verification": "verified",
+        "stability": "requires_repeated_scheduled_observations",
+        "source_reputation": "not_independently_audited",
+        "privacy": "unknown_operator_logging_and_retention_policy",
+        "attachment_protocol_verification": "protocol_verified"
+      },
+      "rank": 23,
+      "attachment_candidate_count": 46,
+      "attachment_tcp_reachable_count": 28,
+      "attachment_protocol_verified_count": 4,
+      "attachment_status": "protocol_verified"
+    },
+    {
+      "id": "confing-costume-telegram",
+      "channel": "confing_Costume",
+      "enabled": true,
+      "discovered": false,
+      "status": "attachment_only",
+      "message_count": 17,
+      "extracted": 0,
+      "endpoint_safe_configs": 0,
+      "safe_configs": 0,
+      "tested": 0,
+      "tcp_reachable": 0,
+      "tcp_unreachable": 0,
+      "proxy_verified": 0,
+      "last_post_at": "2026-12-19T19:29:33+00:00",
+      "last_seen_at": "2026-12-19T22:00:24+00:00",
+      "errors": [],
+      "age_days": 0.1,
+      "attachment_count": 19,
+      "attachment_extensions_found": [
+        ".hc"
+      ],
+      "trust_assessment": {
+        "provenance": "configured_source",
+        "activity": {
+          "last_post_at": "2026-12-19T19:29:33+00:00",
+          "age_days": 0.1
+        },
+        "structural_safety": {
+          "tested": 0,
+          "endpoint_safe": 0
+        },
+        "availability": {
+          "tcp_reachable": 0,
+          "tested": 0
+        },
+        "protocol_verification": "failed_or_not_verified",
+        "stability": "requires_repeated_scheduled_observations",
+        "source_reputation": "not_independently_audited",
+        "privacy": "unknown_operator_logging_and_retention_policy"
+      },
+      "rank": 24
+    },
+    {
+      "id": "telegram-gp-config",
+      "channel": "Gp_config",
+      "enabled": true,
+      "discovered": false,
+      "status": "inactive",
+      "message_count": 0,
+      "extracted": 0,
+      "endpoint_safe_configs": 0,
+      "safe_configs": 0,
+      "tested": 0,
+      "tcp_reachable": 0,
+      "tcp_unreachable": 0,
+      "proxy_verified": 0,
+      "last_post_at": null,
+      "last_seen_at": "2026-12-19T22:00:32+00:00",
+      "errors": [],
+      "attachment_count": 0,
+      "attachment_extensions_found": [],
+      "trust_assessment": {
+        "provenance": "configured_source",
+        "activity": {
+          "last_post_at": null,
+          "age_days": null
+        },
+        "structural_safety": {
+          "tested": 0,
+          "endpoint_safe": 0
+        },
+        "availability": {
+          "tcp_reachable": 0,
+          "tested": 0
+        },
+        "protocol_verification": "failed_or_not_verified",
+        "stability": "requires_repeated_scheduled_observations",
+        "source_reputation": "not_independently_audited",
+        "privacy": "unknown_operator_logging_and_retention_policy"
+      },
+      "rank": 25
+    },
+    {
+      "id": "telegram-nufilter",
+      "channel": "NUFiLTER",
+      "enabled": true,
+      "discovered": false,
+      "status": "attachment_only",
+      "message_count": 17,
+      "extracted": 0,
+      "endpoint_safe_configs": 0,
+      "safe_configs": 0,
+      "tested": 0,
+      "tcp_reachable": 0,
+      "tcp_unreachable": 0,
+      "proxy_verified": 0,
+      "last_post_at": "2026-12-11T09:01:23+00:00",
+      "last_seen_at": "2026-12-19T22:00:42+00:00",
+      "errors": [],
+      "age_days": 8.54,
+      "attachment_count": 4,
+      "attachment_extensions_found": [
+        ".npvs"
+      ],
+      "trust_assessment": {
+        "provenance": "configured_source",
+        "activity": {
+          "last_post_at": "2026-12-11T09:01:23+00:00",
+          "age_days": 8.54
+        },
+        "structural_safety": {
+          "tested": 0,
+          "endpoint_safe": 0
+        },
+        "availability": {
+          "tcp_reachable": 0,
+          "tested": 0
+        },
+        "protocol_verification": "failed_or_not_verified",
+        "stability": "requires_repeated_scheduled_observations",
+        "source_reputation": "not_independently_audited",
+        "privacy": "unknown_operator_logging_and_retention_policy",
+        "attachment_protocol_verification": "not_verified"
+      },
+      "rank": 26,
+      "attachment_candidate_count": 20,
+      "attachment_tcp_reachable_count": 15,
+      "attachment_protocol_verified_count": 0,
+      "attachment_status": "not_verified"
+    },
+    {
+      "id": "srcvpn-telegram",
+      "channel": "srcvpn",
+      "enabled": true,
+      "discovered": false,
+      "status": "attachment_only",
+      "message_count": 20,
+      "extracted": 0,
+      "endpoint_safe_configs": 0,
+      "safe_configs": 0,
+      "tested": 0,
+      "tcp_reachable": 0,
+      "tcp_unreachable": 0,
+      "proxy_verified": 6,
+      "last_post_at": "2026-12-18T18:03:13+00:00",
+      "last_seen_at": "2026-12-19T22:01:10+00:00",
+      "errors": [],
+      "age_days": 1.17,
+      "attachment_count": 18,
+      "attachment_extensions_found": [
+        ".npvs"
+      ],
+      "trust_assessment": {
+        "provenance": "configured_source",
+        "activity": {
+          "last_post_at": "2026-12-18T18:03:13+00:00",
+          "age_days": 1.17
+        },
+        "structural_safety": {
+          "tested": 0,
+          "endpoint_safe": 0
+        },
+        "availability": {
+          "tcp_reachable": 0,
+          "tested": 0
+        },
+        "protocol_verification": "verified",
+        "stability": "requires_repeated_scheduled_observations",
+        "source_reputation": "not_independently_audited",
+        "privacy": "unknown_operator_logging_and_retention_policy",
+        "attachment_protocol_verification": "protocol_verified"
+      },
+      "rank": 27,
+      "attachment_candidate_count": 44,
+      "attachment_tcp_reachable_count": 42,
+      "attachment_protocol_verified_count": 6,
+      "attachment_status": "protocol_verified"
+    },
+    {
+      "id": "v2ray-mammad-telegram",
+      "channel": "v2ray_Mammad",
+      "enabled": true,
+      "discovered": false,
+      "status": "attachment_only",
+      "message_count": 10,
+      "extracted": 0,
+      "endpoint_safe_configs": 0,
+      "safe_configs": 0,
+      "tested": 0,
+      "tcp_reachable": 0,
+      "tcp_unreachable": 0,
+      "proxy_verified": 1,
+      "last_post_at": "2026-12-19T19:00:23+00:00",
+      "last_seen_at": "2026-12-19T22:01:49+00:00",
+      "errors": [],
+      "age_days": 0.13,
+      "attachment_count": 6,
+      "attachment_extensions_found": [
+        ".npvt"
+      ],
+      "trust_assessment": {
+        "provenance": "configured_source",
+        "activity": {
+          "last_post_at": "2026-12-19T19:00:23+00:00",
+          "age_days": 0.13
+        },
+        "structural_safety": {
+          "tested": 0,
+          "endpoint_safe": 0
+        },
+        "availability": {
+          "tcp_reachable": 0,
+          "tested": 0
+        },
+        "protocol_verification": "verified",
+        "stability": "requires_repeated_scheduled_observations",
+        "source_reputation": "not_independently_audited",
+        "privacy": "unknown_operator_logging_and_retention_policy",
+        "attachment_protocol_verification": "protocol_verified"
+      },
+      "rank": 28,
+      "attachment_candidate_count": 1,
+      "attachment_tcp_reachable_count": 1,
+      "attachment_protocol_verified_count": 1,
+      "attachment_status": "protocol_verified"
+    },
+    {
+      "id": "telegram-v2rayng-outline-vpn",
+      "channel": "V2RAYNG_Outline_VPN",
+      "enabled": true,
+      "discovered": false,
+      "status": "no_configs",
+      "message_count": 20,
+      "extracted": 0,
+      "endpoint_safe_configs": 0,
+      "safe_configs": 0,
+      "tested": 0,
+      "tcp_reachable": 0,
+      "tcp_unreachable": 0,
+      "proxy_verified": 0,
+      "last_post_at": "2026-12-19T17:35:25+00:00",
+      "last_seen_at": "2026-12-19T22:01:49+00:00",
+      "errors": [],
+      "age_days": 0.19,
+      "attachment_count": 0,
+      "attachment_extensions_found": [],
+      "trust_assessment": {
+        "provenance": "configured_source",
+        "activity": {
+          "last_post_at": "2026-12-19T17:35:25+00:00",
+          "age_days": 0.19
+        },
+        "structural_safety": {
+          "tested": 0,
+          "endpoint_safe": 0
+        },
+        "availability": {
+          "tcp_reachable": 0,
+          "tested": 0
+        },
+        "protocol_verification": "failed_or_not_verified",
+        "stability": "requires_repeated_scheduled_observations",
+        "source_reputation": "not_independently_audited",
+        "privacy": "unknown_operator_logging_and_retention_policy"
+      },
+      "rank": 29
+    },
+    {
+      "id": "vaslbox-backup-telegram",
+      "channel": "VASLBOX",
+      "enabled": true,
+      "discovered": false,
+      "status": "inactive",
+      "message_count": 0,
+      "extracted": 0,
+      "endpoint_safe_configs": 0,
+      "safe_configs": 0,
+      "tested": 0,
+      "tcp_reachable": 0,
+      "tcp_unreachable": 0,
+      "proxy_verified": 0,
+      "last_post_at": null,
+      "last_seen_at": "2026-12-19T22:01:49+00:00",
+      "errors": [],
+      "attachment_count": 0,
+      "attachment_extensions_found": [],
+      "trust_assessment": {
+        "provenance": "configured_source",
+        "activity": {
+          "last_post_at": null,
+          "age_days": null
+        },
+        "structural_safety": {
+          "tested": 0,
+          "endpoint_safe": 0
+        },
+        "availability": {
+          "tcp_reachable": 0,
+          "tested": 0
+        },
+        "protocol_verification": "failed_or_not_verified",
+        "stability": "requires_repeated_scheduled_observations",
+        "source_reputation": "not_independently_audited",
+        "privacy": "unknown_operator_logging_and_retention_policy"
+      },
+      "rank": 30
+    },
+    {
+      "id": "telegram-v2ray-am",
+      "channel": "v2ray_AM",
+      "enabled": true,
+      "discovered": false,
+      "status": "attachment_only",
+      "message_count": 20,
+      "extracted": 0,
+      "endpoint_safe_configs": 0,
+      "safe_configs": 0,
+      "tested": 0,
+      "tcp_reachable": 0,
+      "tcp_unreachable": 0,
+      "proxy_verified": 0,
+      "last_post_at": "2026-12-18T17:31:29+00:00",
+      "last_seen_at": "2026-12-19T22:02:28+00:00",
+      "errors": [],
+      "age_days": 1.19,
+      "attachment_count": 10,
+      "attachment_extensions_found": [
+        ".npvs",
+        ".npvt"
+      ],
+      "trust_assessment": {
+        "provenance": "configured_source",
+        "activity": {
+          "last_post_at": "2026-12-18T17:31:29+00:00",
+          "age_days": 1.19
+        },
+        "structural_safety": {
+          "tested": 0,
+          "endpoint_safe": 0
+        },
+        "availability": {
+          "tcp_reachable": 0,
+          "tested": 0
+        },
+        "protocol_verification": "failed_or_not_verified",
+        "stability": "requires_repeated_scheduled_observations",
+        "source_reputation": "not_independently_audited",
+        "privacy": "unknown_operator_logging_and_retention_policy"
+      },
+      "rank": 31
+    },
+    {
+      "id": "telegram-amn-net",
+      "channel": "amn_net",
+      "enabled": true,
+      "discovered": false,
+      "status": "no_configs",
+      "message_count": 17,
+      "extracted": 0,
+      "endpoint_safe_configs": 0,
+      "safe_configs": 0,
+      "tested": 0,
+      "tcp_reachable": 0,
+      "tcp_unreachable": 0,
+      "proxy_verified": 0,
+      "last_post_at": "2026-12-18T15:27:40+00:00",
+      "last_seen_at": "2026-12-19T22:02:28+00:00",
+      "errors": [],
+      "age_days": 1.27,
+      "attachment_count": 0,
+      "attachment_extensions_found": [],
+      "trust_assessment": {
+        "provenance": "configured_source",
+        "activity": {
+          "last_post_at": "2026-12-18T15:27:40+00:00",
+          "age_days": 1.27
+        },
+        "structural_safety": {
+          "tested": 0,
+          "endpoint_safe": 0
+        },
+        "availability": {
+          "tcp_reachable": 0,
+          "tested": 0
+        },
+        "protocol_verification": "failed_or_not_verified",
+        "stability": "requires_repeated_scheduled_observations",
+        "source_reputation": "not_independently_audited",
+        "privacy": "unknown_operator_logging_and_retention_policy"
+      },
+      "rank": 32
+    },
+    {
+      "id": "telegram-configx2ray3",
+      "channel": "ConfigX2ray3",
+      "enabled": true,
+      "discovered": false,
+      "status": "inactive",
+      "message_count": 0,
+      "extracted": 0,
+      "endpoint_safe_configs": 0,
+      "safe_configs": 0,
+      "tested": 0,
+      "tcp_reachable": 0,
+      "tcp_unreachable": 0,
+      "proxy_verified": 0,
+      "last_post_at": null,
+      "last_seen_at": "2026-12-19T22:02:28+00:00",
+      "errors": [],
+      "attachment_count": 0,
+      "attachment_extensions_found": [],
+      "trust_assessment": {
+        "provenance": "configured_source",
+        "activity": {
+          "last_post_at": null,
+          "age_days": null
+        },
+        "structural_safety": {
+          "tested": 0,
+          "endpoint_safe": 0
+        },
+        "availability": {
+          "tcp_reachable": 0,
+          "tested": 0
+        },
+        "protocol_verification": "failed_or_not_verified",
+        "stability": "requires_repeated_scheduled_observations",
+        "source_reputation": "not_independently_audited",
+        "privacy": "unknown_operator_logging_and_retention_policy"
+      },
+      "rank": 33
+    },
+    {
+      "id": "telegram-v2ary-nv",
+      "channel": "v2ary_nv",
+      "enabled": true,
+      "discovered": false,
+      "status": "attachment_only",
+      "message_count": 20,
+      "extracted": 0,
+      "endpoint_safe_configs": 0,
+      "safe_configs": 0,
+      "tested": 0,
+      "tcp_reachable": 0,
+      "tcp_unreachable": 0,
+      "proxy_verified": 12,
+      "last_post_at": "2026-12-19T20:52:23+00:00",
+      "last_seen_at": "2026-12-19T22:02:28+00:00",
+      "errors": [],
+      "age_days": 0.05,
+      "attachment_count": 14,
+      "attachment_extensions_found": [
+        ".npvs",
+        ".npvt"
+      ],
+      "trust_assessment": {
+        "provenance": "configured_source",
+        "activity": {
+          "last_post_at": "2026-12-19T20:52:23+00:00",
+          "age_days": 0.05
+        },
+        "structural_safety": {
+          "tested": 0,
+          "endpoint_safe": 0
+        },
+        "availability": {
+          "tcp_reachable": 0,
+          "tested": 0
+        },
+        "protocol_verification": "verified",
+        "stability": "requires_repeated_scheduled_observations",
+        "source_reputation": "not_independently_audited",
+        "privacy": "unknown_operator_logging_and_retention_policy",
+        "attachment_protocol_verification": "protocol_verified"
+      },
+      "rank": 34,
+      "attachment_candidate_count": 141,
+      "attachment_tcp_reachable_count": 125,
+      "attachment_protocol_verified_count": 12,
+      "attachment_status": "protocol_verified"
+    },
+    {
+      "id": "telegram-v2rayngbmx",
+      "channel": "V2rayNgBmx",
+      "enabled": true,
+      "discovered": false,
+      "status": "attachment_only",
+      "message_count": 3,
+      "extracted": 0,
+      "endpoint_safe_configs": 0,
+      "safe_configs": 0,
+      "tested": 0,
+      "tcp_reachable": 0,
+      "tcp_unreachable": 0,
+      "proxy_verified": 52,
+      "last_post_at": "2026-12-19T18:10:50+00:00",
+      "last_seen_at": "2026-12-19T22:02:29+00:00",
+      "errors": [],
+      "age_days": 0.16,
+      "attachment_count": 20,
+      "attachment_extensions_found": [
+        ".npvt"
+      ],
+      "trust_assessment": {
+        "provenance": "configured_source",
+        "activity": {
+          "last_post_at": "2026-12-19T18:10:50+00:00",
+          "age_days": 0.16
+        },
+        "structural_safety": {
+          "tested": 0,
+          "endpoint_safe": 0
+        },
+        "availability": {
+          "tcp_reachable": 0,
+          "tested": 0
+        },
+        "protocol_verification": "verified",
+        "stability": "requires_repeated_scheduled_observations",
+        "source_reputation": "not_independently_audited",
+        "privacy": "unknown_operator_logging_and_retention_policy",
+        "attachment_protocol_verification": "protocol_verified"
+      },
+      "rank": 35,
+      "attachment_candidate_count": 226,
+      "attachment_tcp_reachable_count": 196,
+      "attachment_protocol_verified_count": 52,
+      "attachment_status": "protocol_verified"
+    },
+    {
+      "id": "telegram-blackray",
+      "channel": "blackRay",
+      "enabled": true,
+      "discovered": false,
+      "status": "attachment_only",
+      "message_count": 16,
+      "extracted": 0,
+      "endpoint_safe_configs": 0,
+      "safe_configs": 0,
+      "tested": 0,
+      "tcp_reachable": 0,
+      "tcp_unreachable": 0,
+      "proxy_verified": 28,
+      "last_post_at": "2026-12-19T21:40:54+00:00",
+      "last_seen_at": "2026-12-19T22:03:19+00:00",
+      "errors": [],
+      "age_days": 0.02,
+      "attachment_count": 3,
+      "attachment_extensions_found": [
+        ".npvs"
+      ],
+      "trust_assessment": {
+        "provenance": "configured_source",
+        "activity": {
+          "last_post_at": "2026-12-19T21:40:54+00:00",
+          "age_days": 0.02
+        },
+        "structural_safety": {
+          "tested": 0,
+          "endpoint_safe": 0
+        },
+        "availability": {
+          "tcp_reachable": 0,
+          "tested": 0
+        },
+        "protocol_verification": "verified",
+        "stability": "requires_repeated_scheduled_observations",
+        "source_reputation": "not_independently_audited",
+        "privacy": "unknown_operator_logging_and_retention_policy",
+        "attachment_protocol_verification": "protocol_verified"
+      },
+      "rank": 36,
+      "attachment_candidate_count": 66,
+      "attachment_tcp_reachable_count": 56,
+      "attachment_protocol_verified_count": 28,
+      "attachment_status": "protocol_verified"
+    },
+    {
+      "id": "telegram-npvtime",
+      "channel": "npvtime",
+      "enabled": true,
+      "discovered": false,
+      "status": "attachment_only",
+      "message_count": 15,
+      "extracted": 0,
+      "endpoint_safe_configs": 0,
+      "safe_configs": 0,
+      "tested": 0,
+      "tcp_reachable": 0,
+      "tcp_unreachable": 0,
+      "proxy_verified": 3,
+      "last_post_at": "2026-12-18T20:59:33+00:00",
+      "last_seen_at": "2026-12-19T22:03:19+00:00",
+      "errors": [],
+      "age_days": 1.04,
+      "attachment_count": 14,
+      "attachment_extensions_found": [
+        ".npvs"
+      ],
+      "trust_assessment": {
+        "provenance": "configured_source",
+        "activity": {
+          "last_post_at": "2026-12-18T20:59:33+00:00",
+          "age_days": 1.04
+        },
+        "structural_safety": {
+          "tested": 0,
+          "endpoint_safe": 0
+        },
+        "availability": {
+          "tcp_reachable": 0,
+          "tested": 0
+        },
+        "protocol_verification": "verified",
+        "stability": "requires_repeated_scheduled_observations",
+        "source_reputation": "not_independently_audited",
+        "privacy": "unknown_operator_logging_and_retention_policy",
+        "attachment_protocol_verification": "protocol_verified"
+      },
+      "rank": 37,
+      "attachment_candidate_count": 50,
+      "attachment_tcp_reachable_count": 8,
+      "attachment_protocol_verified_count": 3,
+      "attachment_status": "protocol_verified"
+    },
+    {
+      "id": "telegram-irnova-group",
+      "channel": "irnova_group",
+      "enabled": true,
+      "discovered": false,
+      "status": "inactive",
+      "message_count": 0,
+      "extracted": 0,
+      "endpoint_safe_configs": 0,
+      "safe_configs": 0,
+      "tested": 0,
+      "tcp_reachable": 0,
+      "tcp_unreachable": 0,
+      "proxy_verified": 0,
+      "last_post_at": null,
+      "last_seen_at": "2026-12-19T22:03:19+00:00",
+      "errors": [],
+      "attachment_count": 0,
+      "attachment_extensions_found": [],
+      "trust_assessment": {
+        "provenance": "configured_source",
+        "activity": {
+          "last_post_at": null,
+          "age_days": null
+        },
+        "structural_safety": {
+          "tested": 0,
+          "endpoint_safe": 0
+        },
+        "availability": {
+          "tcp_reachable": 0,
+          "tested": 0
+        },
+        "protocol_verification": "failed_or_not_verified",
+        "stability": "requires_repeated_scheduled_observations",
+        "source_reputation": "not_independently_audited",
+        "privacy": "unknown_operator_logging_and_retention_policy"
+      },
+      "rank": 38
+    },
+    {
+      "id": "discovered-another-channel",
+      "channel": "another_channel",
+      "enabled": false,
+      "discovered": true,
+      "status": "rejected_placeholder",
+      "message_count": 0,
+      "extracted": 0,
+      "endpoint_safe_configs": 0,
+      "safe_configs": 0,
+      "tested": 0,
+      "tcp_reachable": 0,
+      "tcp_unreachable": 0,
+      "proxy_verified": 0,
+      "last_post_at": null,
+      "last_seen_at": "2026-12-19T22:03:50+00:00",
+      "errors": [],
+      "rejection_reason": "placeholder_or_invalid_telegram_username",
+      "rank": 39
+    },
+    {
+      "id": "discovered-channel-name",
+      "channel": "channel_name",
+      "enabled": false,
+      "discovered": true,
+      "status": "rejected_placeholder",
+      "message_count": 0,
+      "extracted": 0,
+      "endpoint_safe_configs": 0,
+      "safe_configs": 0,
+      "tested": 0,
+      "tcp_reachable": 0,
+      "tcp_unreachable": 0,
+      "proxy_verified": 0,
+      "last_post_at": null,
+      "last_seen_at": "2026-12-19T22:03:50+00:00",
+      "errors": [],
+      "rejection_reason": "placeholder_or_invalid_telegram_username",
+      "rank": 40
+    },
+    {
+      "id": "discovered-freestarsonlinebot",
+      "channel": "FreeStarsOnlineBot",
+      "enabled": false,
+      "discovered": true,
+      "status": "rejected_placeholder",
+      "message_count": 0,
+      "extracted": 0,
+      "endpoint_safe_configs": 0,
+      "safe_configs": 0,
+      "tested": 0,
+      "tcp_reachable": 0,
+      "tcp_unreachable": 0,
+      "proxy_verified": 0,
+      "last_post_at": null,
+      "last_seen_at": "2026-12-19T22:03:50+00:00",
+      "errors": [],
+      "rejection_reason": "placeholder_or_invalid_telegram_username",
+      "rank": 41
+    },
+    {
+      "id": "discovered-freevpntkm-bot",
+      "channel": "freevpntkm_bot",
+      "enabled": false,
+      "discovered": true,
+      "status": "rejected_placeholder",
+      "message_count": 0,
+      "extracted": 0,
+      "endpoint_safe_configs": 0,
+      "safe_configs": 0,
+      "tested": 0,
+      "tcp_reachable": 0,
+      "tcp_unreachable": 0,
+      "proxy_verified": 0,
+      "last_post_at": null,
+      "last_seen_at": "2026-12-19T22:03:50+00:00",
+      "errors": [],
+      "rejection_reason": "placeholder_or_invalid_telegram_username",
+      "rank": 42
+    },
+    {
+      "id": "discovered-happ-unlock-bot",
+      "channel": "happ_unlock_bot",
+      "enabled": false,
+      "discovered": true,
+      "status": "rejected_placeholder",
+      "message_count": 0,
+      "extracted": 0,
+      "endpoint_safe_configs": 0,
+      "safe_configs": 0,
+      "tested": 0,
+      "tcp_reachable": 0,
+      "tcp_unreachable": 0,
+      "proxy_verified": 0,
+      "last_post_at": null,
+      "last_seen_at": "2026-12-19T22:03:50+00:00",
+      "errors": [],
+      "rejection_reason": "placeholder_or_invalid_telegram_username",
+      "rank": 43
+    },
+    {
+      "id": "discovered-ipwhois-cfcheckbot",
+      "channel": "IPWHOIS_CFCheckBot",
+      "enabled": false,
+      "discovered": true,
+      "status": "rejected_placeholder",
+      "message_count": 0,
+      "extracted": 0,
+      "endpoint_safe_configs": 0,
+      "safe_configs": 0,
+      "tested": 0,
+      "tcp_reachable": 0,
+      "tcp_unreachable": 0,
+      "proxy_verified": 0,
+      "last_post_at": null,
+      "last_seen_at": "2026-12-19T22:03:50+00:00",
+      "errors": [],
+      "rejection_reason": "placeholder_or_invalid_telegram_username",
+      "rank": 44
+    },
+    {
+      "id": "discovered-proxy",
+      "channel": "proxy",
+      "enabled": false,
+      "discovered": true,
+      "status": "rejected_placeholder",
+      "message_count": 0,
+      "extracted": 0,
+      "endpoint_safe_configs": 0,
+      "safe_configs": 0,
+      "tested": 0,
+      "tcp_reachable": 0,
+      "tcp_unreachable": 0,
+      "proxy_verified": 0,
+      "last_post_at": null,
+      "last_seen_at": "2026-12-19T22:03:50+00:00",
+      "errors": [],
+      "rejection_reason": "placeholder_or_invalid_telegram_username",
+      "rank": 45
+    },
+    {
+      "id": "discovered-socks",
+      "channel": "socks",
+      "enabled": false,
+      "discovered": true,
+      "status": "rejected_placeholder",
+      "message_count": 0,
+      "extracted": 0,
+      "endpoint_safe_configs": 0,
+      "safe_configs": 0,
+      "tested": 0,
+      "tcp_reachable": 0,
+      "tcp_unreachable": 0,
+      "proxy_verified": 0,
+      "last_post_at": null,
+      "last_seen_at": "2026-12-19T22:03:50+00:00",
+      "errors": [],
+      "rejection_reason": "placeholder_or_invalid_telegram_username",
+      "rank": 46
+    },
+    {
+      "id": "discovered-some-channel",
+      "channel": "some_channel",
+      "enabled": false,
+      "discovered": true,
+      "status": "rejected_placeholder",
+      "message_count": 0,
+      "extracted": 0,
+      "endpoint_safe_configs": 0,
+      "safe_configs": 0,
+      "tested": 0,
+      "tcp_reachable": 0,
+      "tcp_unreachable": 0,
+      "proxy_verified": 0,
+      "last_post_at": null,
+      "last_seen_at": "2026-12-19T22:03:50+00:00",
+      "errors": [],
+      "rejection_reason": "placeholder_or_invalid_telegram_username",
+      "rank": 47
+    },
+    {
+      "id": "discovered-urlsources",
+      "channel": "urlsources",
+      "enabled": false,
+      "discovered": true,
+      "status": "rejected_placeholder",
+      "message_count": 0,
+      "extracted": 0,
+      "endpoint_safe_configs": 0,
+      "safe_configs": 0,
+      "tested": 0,
+      "tcp_reachable": 0,
+      "tcp_unreachable": 0,
+      "proxy_verified": 0,
+      "last_post_at": null,
+      "last_seen_at": "2026-12-19T22:03:50+00:00",
+      "errors": [],
+      "rejection_reason": "placeholder_or_invalid_telegram_username",
+      "rank": 48
+    },
+    {
+      "id": "discovered-vpnsmegabot",
+      "channel": "vpnsmegabot",
+      "enabled": false,
+      "discovered": true,
+      "status": "rejected_placeholder",
+      "message_count": 0,
+      "extracted": 0,
+      "endpoint_safe_configs": 0,
+      "safe_configs": 0,
+      "tested": 0,
+      "tcp_reachable": 0,
+      "tcp_unreachable": 0,
+      "proxy_verified": 0,
+      "last_post_at": null,
+      "last_seen_at": "2026-12-19T22:03:50+00:00",
+      "errors": [],
+      "rejection_reason": "placeholder_or_invalid_telegram_username",
+      "rank": 49
+    }
+  ],
+  "rotation": {
+    "mode": "ranked_existing_sources",
+    "blocked": false,
+    "retention_policy": "configured sources are never auto-deleted; low-frequency sources with safe endpoints remain eligible; sources without current profiles are rechecked on every run",
+    "selected_sources": [
+      {
+        "id": "telegram-configraygan",
+        "channel": "configraygan",
+        "rank": 1,
+        "extracted": 143,
+        "safe_configs": 73,
+        "tcp_reachable": 73,
+        "attachment_profiles_verified": 0,
+        "attachment_tcp_reachable": 0
+      },
+      {
+        "id": "discovered-v2ma-apk",
+        "channel": "v2ma_apk",
+        "rank": 2,
+        "extracted": 127,
+        "safe_configs": 65,
+        "tcp_reachable": 65,
+        "attachment_profiles_verified": 0,
+        "attachment_tcp_reachable": 0
+      },
+      {
+        "id": "vpsave-telegram",
+        "channel": "VPsave",
+        "rank": 3,
+        "extracted": 192,
+        "safe_configs": 59,
+        "tcp_reachable": 59,
+        "attachment_profiles_verified": 0,
+        "attachment_tcp_reachable": 0
+      },
+      {
+        "id": "marambashi-telegram",
+        "channel": "MARAMBASHI",
+        "rank": 4,
+        "extracted": 53,
+        "safe_configs": 52,
+        "tcp_reachable": 52,
+        "attachment_profiles_verified": 19,
+        "attachment_tcp_reachable": 23
+      },
+      {
+        "id": "discovered-marambashi2",
+        "channel": "Marambashi2",
+        "rank": 5,
+        "extracted": 47,
+        "safe_configs": 46,
+        "tcp_reachable": 46,
+        "attachment_profiles_verified": 19,
+        "attachment_tcp_reachable": 23
+      },
+      {
+        "id": "discovered-surfboardv2ray",
+        "channel": "Surfboardv2ray",
+        "rank": 6,
+        "extracted": 44,
+        "safe_configs": 44,
+        "tcp_reachable": 44,
+        "attachment_profiles_verified": 0,
+        "attachment_tcp_reachable": 0
+      },
+      {
+        "id": "telegram-npvt-vpn",
+        "channel": "NPVT_VPN",
+        "rank": 7,
+        "extracted": 56,
+        "safe_configs": 28,
+        "tcp_reachable": 28,
+        "attachment_profiles_verified": 0,
+        "attachment_tcp_reachable": 0
+      },
+      {
+        "id": "discovered-configx2ray",
+        "channel": "ConfigX2ray",
+        "rank": 8,
+        "extracted": 31,
+        "safe_configs": 28,
+        "tcp_reachable": 28,
+        "attachment_profiles_verified": 26,
+        "attachment_tcp_reachable": 305
+      },
+      {
+        "id": "telegram-configwireguard",
+        "channel": "ConfigWireguard",
+        "rank": 9,
+        "extracted": 23,
+        "safe_configs": 23,
+        "tcp_reachable": 23,
+        "attachment_profiles_verified": 0,
+        "attachment_tcp_reachable": 0
+      },
+      {
+        "id": "discovered-abc-vpn-configs",
+        "channel": "abc_vpn_configs",
+        "rank": 10,
+        "extracted": 18,
+        "safe_configs": 18,
+        "tcp_reachable": 18,
+        "attachment_profiles_verified": 0,
+        "attachment_tcp_reachable": 0
+      },
+      {
+        "id": "v2ray-free-conf-telegram",
+        "channel": "v2ray_free_conf",
+        "rank": 11,
+        "extracted": 19,
+        "safe_configs": 17,
+        "tcp_reachable": 17,
+        "attachment_profiles_verified": 0,
+        "attachment_tcp_reachable": 0
+      },
+      {
+        "id": "discovered-persianvpnhub",
+        "channel": "persianvpnhub",
+        "rank": 12,
+        "extracted": 17,
+        "safe_configs": 17,
+        "tcp_reachable": 17,
+        "attachment_profiles_verified": 22,
+        "attachment_tcp_reachable": 27
+      },
+      {
+        "id": "discovered-free-vpn-configs-v2rayn",
+        "channel": "Free_VPN_Configs_v2rayN",
+        "rank": 13,
+        "extracted": 18,
+        "safe_configs": 14,
+        "tcp_reachable": 14,
+        "attachment_profiles_verified": 0,
+        "attachment_tcp_reachable": 0
+      },
+      {
+        "id": "proxy-kafee-telegram",
+        "channel": "proxy_kafee",
+        "rank": 14,
+        "extracted": 13,
+        "safe_configs": 13,
+        "tcp_reachable": 13,
+        "attachment_profiles_verified": 0,
+        "attachment_tcp_reachable": 0
+      },
+      {
+        "id": "telegram-jofavpn",
+        "channel": "JOFAVPN",
+        "rank": 15,
+        "extracted": 11,
+        "safe_configs": 11,
+        "tcp_reachable": 11,
+        "attachment_profiles_verified": 0,
+        "attachment_tcp_reachable": 67
+      },
+      {
+        "id": "telegram-proxymtprotoir",
+        "channel": "ProxyMTProtoIR",
+        "rank": 16,
+        "extracted": 8,
+        "safe_configs": 8,
+        "tcp_reachable": 8,
+        "attachment_profiles_verified": 0,
+        "attachment_tcp_reachable": 0
+      },
+      {
+        "id": "discovered-privatevpns",
+        "channel": "PrivateVPNs",
+        "rank": 17,
+        "extracted": 14,
+        "safe_configs": 4,
+        "tcp_reachable": 4,
+        "attachment_profiles_verified": 0,
+        "attachment_tcp_reachable": 0
+      },
+      {
+        "id": "telegram-iranping24",
+        "channel": "iranping24",
+        "rank": 18,
+        "extracted": 3,
+        "safe_configs": 3,
+        "tcp_reachable": 3,
+        "attachment_profiles_verified": 0,
+        "attachment_tcp_reachable": 23
+      },
+      {
+        "id": "discovered-goudrat-proxy",
+        "channel": "Goudrat_Proxy",
+        "rank": 19,
+        "extracted": 2,
+        "safe_configs": 1,
+        "tcp_reachable": 1,
+        "attachment_profiles_verified": 0,
+        "attachment_tcp_reachable": 0
+      },
+      {
+        "id": "telegram-v2rayngbmx",
+        "channel": "V2rayNgBmx",
+        "rank": 35,
+        "extracted": 226,
+        "safe_configs": 226,
+        "tcp_reachable": 196,
+        "selection_basis": "attachment_protocol_verified"
+      },
+      {
+        "id": "telegram-blackray",
+        "channel": "blackRay",
+        "rank": 36,
+        "extracted": 66,
+        "safe_configs": 66,
+        "tcp_reachable": 56,
+        "selection_basis": "attachment_protocol_verified"
+      },
+      {
+        "id": "telegram-npvtime",
+        "channel": "npvtime",
+        "rank": 37,
+        "extracted": 50,
+        "safe_configs": 50,
+        "tcp_reachable": 8,
+        "selection_basis": "attachment_protocol_verified"
+      },
+      {
+        "id": "srcvpn-telegram",
+        "channel": "srcvpn",
+        "rank": 27,
+        "extracted": 44,
+        "safe_configs": 44,
+        "tcp_reachable": 42,
+        "selection_basis": "attachment_protocol_verified"
+      },
+      {
+        "id": "telegram-v2ary-nv",
+        "channel": "v2ary_nv",
+        "rank": 34,
+        "extracted": 141,
+        "safe_configs": 141,
+        "tcp_reachable": 125,
+        "selection_basis": "attachment_protocol_verified"
+      },
+      {
+        "id": "v2ray-mammad-telegram",
+        "channel": "v2ray_Mammad",
+        "rank": 28,
+        "extracted": 1,
+        "safe_configs": 1,
+        "tcp_reachable": 1,
+        "selection_basis": "attachment_protocol_verified"
+      },
+      {
+        "id": "telegram-configvibes",
+        "channel": "Configvibes",
+        "rank": 23,
+        "extracted": 46,
+        "safe_configs": 46,
+        "tcp_reachable": 28,
+        "selection_basis": "attachment_protocol_verified"
+      }
+    ],
+    "excluded_sources": [
+      {
+        "id": "telegram-khan-aghavpn",
+        "channel": "Khan_aghavpn",
+        "reason": "no_reachable_endpoints"
+      },
+      {
+        "id": "discovered-raydikalx",
+        "channel": "Raydikalx",
+        "reason": "no_reachable_endpoints"
+      },
+      {
+        "id": "telegram-configshere",
+        "channel": "configshere",
+        "reason": "no_configs"
+      },
+      {
+        "id": "confing-costume-telegram",
+        "channel": "confing_Costume",
+        "reason": "attachment_only"
+      },
+      {
+        "id": "telegram-gp-config",
+        "channel": "Gp_config",
+        "reason": "inactive"
+      },
+      {
+        "id": "telegram-nufilter",
+        "channel": "NUFiLTER",
+        "reason": "attachment_only"
+      },
+      {
+        "id": "telegram-v2rayng-outline-vpn",
+        "channel": "V2RAYNG_Outline_VPN",
+        "reason": "no_configs"
+      },
+      {
+        "id": "vaslbox-backup-telegram",
+        "channel": "VASLBOX",
+        "reason": "inactive"
+      },
+      {
+        "id": "telegram-v2ray-am",
+        "channel": "v2ray_AM",
+        "reason": "attachment_only"
+      },
+      {
+        "id": "telegram-amn-net",
+        "channel": "amn_net",
+        "reason": "no_configs"
+      },
+      {
+        "id": "telegram-configx2ray3",
+        "channel": "ConfigX2ray3",
+        "reason": "inactive"
+      },
+      {
+        "id": "telegram-irnova-group",
+        "channel": "irnova_group",
+        "reason": "inactive"
+      }
+    ],
+    "error_sources": [],
+    "new_candidates_auto_enabled": false,
+    "partial_source_errors_do_not_block_healthy_peers": true
+  },
+  "trust_policy": "source reputation is provisional; technical reachability and protocol success are measured separately; operator logging/privacy cannot be proven from client-side tests; new discoveries remain disabled until review",
+  "selection_policy": "enabled catalog sources are re-evaluated independently; a source error does not block healthy peers; only DNS-safe, TCP-reachable and protocol-verified Telegram profiles are published; low-frequency enabled sources with reachable endpoints remain eligible",
+  "telegram_validation_level": "URI safety + public DNS + TCP reachability + sing-box body-producing HTTPS endpoint failover; only verified profiles are emitted; MTProto attachment candidates are locally parsed where format support exists and independently gated by URI safety, public DNS/TCP and sing-box protocol verification.",
+  "connectivity_semantics": "Telegram feed candidates must pass URI safety, public DNS, TCP reachability and, when enabled, a sing-box HTTP 204 request; external profiles are reported separately and require their own protocol-verification snapshot. Attachment-derived profiles are published only after the same sing-box protocol gate; encrypted/unsupported payloads remain quarantined and are not emitted.",
+  "attachment_ingestion": {
+    "download_status": "ok",
+    "download_error": null,
+    "downloaded_this_run": 0,
+    "downloaded_total": 496,
+    "downloaded_manifest": "/mnt/aicp-data/quarantine/telegram-attachments/manifest.json",
+    "parser": "AICP NPV Tunnel local library (NPVT/NPVS/NPVO)",
+    "parser_stats": {
+      "files_seen": 304,
+      "files_with_importable_candidates": 228,
+      "files_without_importable_candidates": 76,
+      "source_count": 17,
+      "candidate_count": 2334,
+      "unique_candidate_count": 1132,
+      "errors": [],
+      "output_mode": "0600"
+    },
+    "parser_source_stats": {
+      "discovered-configx2ray": {
+        "files": 34,
+        "profile_occurrences": 721,
+        "profiles": 361,
+        "channel": "ConfigX2ray"
+      },
+      "discovered-marambashi2": {
+        "files": 9,
+        "profile_occurrences": 54,
+        "profiles": 25,
+        "channel": "Marambashi2"
+      },
+      "discovered-persianvpnhub": {
+        "files": 5,
+        "profile_occurrences": 58,
+        "profiles": 32,
+        "channel": "persianvpnhub"
+      },
+      "marambashi-telegram": {
+        "files": 9,
+        "profile_occurrences": 54,
+        "profiles": 25,
+        "channel": "MARAMBASHI"
+      },
+      "srcvpn-telegram": {
+        "files": 19,
+        "profile_occurrences": 45,
+        "profiles": 45,
+        "channel": "srcvpn"
+      },
+      "telegram-blackray": {
+        "files": 13,
+        "profile_occurrences": 127,
+        "profiles": 66,
+        "channel": "blackRay"
+      },
+      "telegram-configvibes": {
+        "files": 29,
+        "profile_occurrences": 46,
+        "profiles": 46,
+        "channel": "Configvibes"
+      },
+      "telegram-iranping24": {
+        "files": 10,
+        "profile_occurrences": 28,
+        "profiles": 27,
+        "channel": "iranping24"
+      },
+      "telegram-jofavpn": {
+        "files": 7,
+        "profile_occurrences": 67,
+        "profiles": 67,
+        "channel": "JOFAVPN"
+      },
+      "telegram-khan-aghavpn": {
+        "files": 12,
+        "profile_occurrences": 0,
+        "profiles": 0,
+        "channel": "Khan_aghavpn"
+      },
+      "telegram-npvt-vpn": {
+        "files": 4,
+        "profile_occurrences": 0,
+        "profiles": 0,
+        "channel": "NPVT_VPN"
+      },
+      "telegram-npvtime": {
+        "files": 14,
+        "profile_occurrences": 56,
+        "profiles": 50,
+        "channel": "npvtime"
+      },
+      "telegram-nufilter": {
+        "files": 4,
+        "profile_occurrences": 20,
+        "profiles": 20,
+        "channel": "NUFiLTER"
+      },
+      "telegram-v2ary-nv": {
+        "files": 24,
+        "profile_occurrences": 194,
+        "profiles": 141,
+        "channel": "v2ary_nv"
+      },
+      "telegram-v2ray-am": {
+        "files": 11,
+        "profile_occurrences": 0,
+        "profiles": 0,
+        "channel": "v2ray_AM"
+      },
+      "telegram-v2rayngbmx": {
+        "files": 80,
+        "profile_occurrences": 863,
+        "profiles": 226,
+        "channel": "V2rayNgBmx"
+      },
+      "v2ray-mammad-telegram": {
+        "files": 20,
+        "profile_occurrences": 1,
+        "profiles": 1,
+        "channel": "v2ray_Mammad"
+      }
+    },
+    "parser_errors": [],
+    "tcp_reachable": 721,
+    "tcp_status_counts": {
+      "tcp_reachable": 721,
+      "tcp_unreachable": 136,
+      "dns_unresolved": 20
+    },
+    "protocol_tested": 299,
+    "protocol_verified": 139,
+    "protocol_errors": 0,
+    "candidate_count_by_source": {
+      "telegram-configvibes": 46,
+      "telegram-iranping24": 27,
+      "srcvpn-telegram": 44,
+      "telegram-blackray": 66,
+      "telegram-v2rayngbmx": 226,
+      "telegram-v2ary-nv": 141,
+      "discovered-configx2ray": 361,
+      "telegram-npvtime": 50,
+      "discovered-persianvpnhub": 32,
+      "telegram-jofavpn": 67,
+      "marambashi-telegram": 25,
+      "discovered-marambashi2": 25,
+      "telegram-nufilter": 20,
+      "v2ray-mammad-telegram": 1
+    },
+    "tcp_reachable_by_source": {
+      "telegram-configvibes": 28,
+      "telegram-iranping24": 23,
+      "srcvpn-telegram": 42,
+      "telegram-blackray": 56,
+      "telegram-v2rayngbmx": 196,
+      "telegram-v2ary-nv": 125,
+      "discovered-configx2ray": 305,
+      "discovered-persianvpnhub": 27,
+      "telegram-jofavpn": 67,
+      "marambashi-telegram": 23,
+      "discovered-marambashi2": 23,
+      "telegram-nufilter": 15,
+      "telegram-npvtime": 8,
+      "v2ray-mammad-telegram": 1
+    },
+    "verified_by_source": {
+      "discovered-configx2ray": 26,
+      "telegram-v2rayngbmx": 52,
+      "marambashi-telegram": 19,
+      "discovered-marambashi2": 19,
+      "telegram-blackray": 28,
+      "discovered-persianvpnhub": 22,
+      "telegram-npvtime": 3,
+      "srcvpn-telegram": 6,
+      "telegram-v2ary-nv": 12,
+      "v2ray-mammad-telegram": 1,
+      "telegram-configvibes": 4
+    },
+    "combined_verified_total": 296,
+    "text_pipeline_verified_before_merge": 161,
+    "attachment_profiles_added": 135,
+    "verification_evidence": "/var/lib/aicp-vpn-source-intelligence/telegram-attachment-ingestion-summary.json"
+  }
+}
